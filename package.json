@@ -1,0 +1,15 @@
+{
+  "name": "codex-claude-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "ask": "node ask.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@openai/codex-sdk": "^0.174.0",
+    "zod": "^4.6.7"
+  }
+}
